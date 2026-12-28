@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="Segoe UI, system-ui, sans-serif" role="img" aria-label="Fan speed at each temperature for the Quiet, Balanced and Cool presets">
+<rect width="860" height="440" rx="14" fill="#141414"/>
+<text x="80" y="34" fill="#a6a6a0" font-size="15">Fan speed</text>
+<text x="824" y="425" fill="#a6a6a0" font-size="15" text-anchor="end">CPU temperature</text>
+<path d="M80 370.0H824" stroke="#303030"/><text x="68" y="375.0" fill="#a6a6a0" font-size="14" text-anchor="end">0%</text>
+<path d="M80 292.5H824" stroke="#303030"/><text x="68" y="297.5" fill="#a6a6a0" font-size="14" text-anchor="end">25%</text>
+<path d="M80 215.0H824" stroke="#303030"/><text x="68" y="220.0" fill="#a6a6a0" font-size="14" text-anchor="end">50%</text>
+<path d="M80 137.5H824" stroke="#303030"/><text x="68" y="142.5" fill="#a6a6a0" font-size="14" text-anchor="end">75%</text>
+<path d="M80 60.0H824" stroke="#303030"/><text x="68" y="65.0" fill="#a6a6a0" font-size="14" text-anchor="end">100%</text>
+<text x="80.0" y="394" fill="#a6a6a0" font-size="14" text-anchor="middle">40°</text>
+<text x="204.0" y="394" fill="#a6a6a0" font-size="14" text-anchor="middle">50°</text>
+<text x="328.0" y="394" fill="#a6a6a0" font-size="14" text-anchor="middle">60°</text>
+<text x="452.0" y="394" fill="#a6a6a0" font-size="14" text-anchor="middle">70°</text>
+<text x="576.0" y="394" fill="#a6a6a0" font-size="14" text-anchor="middle">80°</text>
+<text x="700.0" y="394" fill="#a6a6a0" font-size="14" text-anchor="middle">90°</text>
+<text x="824.0" y="394" fill="#a6a6a0" font-size="14" text-anchor="middle">100°</text>
+<path d="M80.0 292.5L204.0 292.5L328.0 277.0L452.0 246.0L576.0 184.0L700.0 106.5L700.0 60.0L824.0 60.0" fill="none" stroke="#8f8f89" stroke-width="3" stroke-linejoin="round"/>
+<text x="92.4" y="283.5" fill="#8f8f89" font-size="16" font-weight="600">Quiet</text>
+<path d="M80.0 277.0L204.0 277.0L328.0 246.0L452.0 199.5L576.0 137.5L700.0 60.0L700.0 60.0L824.0 60.0" fill="none" stroke="#b6ff00" stroke-width="4" stroke-linejoin="round"/>
+<text x="92.4" y="268.0" fill="#b6ff00" font-size="16" font-weight="600">Balanced</text>
+<path d="M80.0 230.5L204.0 230.5L328.0 199.5L452.0 153.0L576.0 91.0L700.0 60.0L700.0 60.0L824.0 60.0" fill="none" stroke="#f2f2ee" stroke-width="3" stroke-linejoin="round"/>
+<text x="92.4" y="221.5" fill="#f2f2ee" font-size="16" font-weight="600">Cool</text>
+</svg>
