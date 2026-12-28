@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="coolcurve">
+  <!-- Five swept blades whose tips draw a turning five-pointed star. -->
+  <rect width="512" height="512" rx="112" fill="#141414"/>
+  <g fill="#B6FF00">
+    <path id="blade" d="M 229.4 206.7 C 206 132 252 58 344 50 C 304 90 290 146 303.2 225.8 A 56 56 0 0 0 229.4 206.7 Z"/>
+    <use href="#blade" transform="rotate(72 256 256)"/>
+    <use href="#blade" transform="rotate(144 256 256)"/>
+    <use href="#blade" transform="rotate(216 256 256)"/>
+    <use href="#blade" transform="rotate(288 256 256)"/>
+    <circle cx="256" cy="256" r="34"/>
+  </g>
+</svg>

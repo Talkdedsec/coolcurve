@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <!-- Only for the tray icon. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CoolCurve</RootNamespace>
+    <AssemblyName>coolcurve</AssemblyName>
+    <ApplicationIcon>assets\coolcurve.ico</ApplicationIcon>
+    <!-- A small tray program: less memory matters more than peak speed. -->
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>false</TieredPGO>
+    <Version>0.2.1</Version>
+    <Authors>Talkdedsec</Authors>
+    <Company>Talkdedsec</Company>
+    <Product>CoolCurve</Product>
+    <Description>Fan control for Windows laptops.</Description>
+  </PropertyGroup>
+
+  <!-- Debug runs without admin rights, for the self test and the demo device. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <!-- No symbol file: it would carry the build folder's path into the published exe. -->
+    <DebugType>none</DebugType>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Resource Include="assets\coolcurve.png" />
+    <Resource Include="assets\coolcurve.ico" />
+    <Resource Include="assets\talkdedsec.png" />
+    <PackageReference Include="System.Management" Version="10.0.0" />
+  </ItemGroup>
+
+</Project>

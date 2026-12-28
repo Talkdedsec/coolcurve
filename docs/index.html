@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoolCurve: fan control for Windows laptops</title>
+<meta name="description" content="Pick Quiet, Balanced or Cool, draw your own fan curve, or leave it to the laptop. Free and open source, English and Turkish.">
+<link rel="canonical" href="https://talkdedsec.github.io/coolcurve/">
+<meta name="theme-color" content="#141414">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CoolCurve: fan control for Windows laptops">
+<meta property="og:description" content="Pick Quiet, Balanced or Cool, or draw your own fan curve. Free and open source.">
+<meta property="og:url" content="https://talkdedsec.github.io/coolcurve/">
+<meta property="og:image" content="https://talkdedsec.github.io/coolcurve/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-tr="İçeriğe geç">Skip to content</a>
+<header>
+  <a class="brand" href="#main"><img src="favicon.svg" width="32" height="32" alt="">CoolCurve</a>
+  <nav>
+    <a href="#laptops" data-tr="Laptoplar">Laptops</a>
+    <a href="#safety" data-tr="Güvenlik">Safety</a>
+    <a href="https://github.com/Talkdedsec/coolcurve">GitHub</a>
+    <button id="lang" type="button" lang="tr">Türkçe</button>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="intro">
+      <h1 data-tr="Laptopunun fanı senin dediğin gibi dönsün.">Your laptop's fan, on your terms.</h1>
+      <p class="lede" data-tr="Sessiz, Dengeli veya Serin'i seç, kendi eğrini çiz ya da işi laptopa bırak. Windows için ücretsiz ve açık kaynak.">Pick Quiet, Balanced or Cool, draw your own curve, or leave it to the laptop. Free and open source, for Windows.</p>
+      <a class="button" href="https://github.com/Talkdedsec/coolcurve/releases/latest" data-tr="Windows için indir">Download for Windows</a>
+      <p class="note"><span data-tr=".NET 10 Desktop Runtime gerekir.">Needs the .NET 10 Desktop Runtime.</span> <a href="https://dotnet.microsoft.com/download/dotnet/10.0" data-tr="Microsoft'tan al">Get it from Microsoft</a></p>
+    </div>
+
+    <div class="sim" role="group" aria-label="Try the fan curve" data-tr-label="Fan eğrisini dene">
+      <div class="choices" role="radiogroup" aria-label="Fan mode" data-tr-label="Fan modu">
+        <label><input type="radio" name="mode" value="quiet"><span data-tr="Sessiz">Quiet</span></label>
+        <label><input type="radio" name="mode" value="balanced" checked><span data-tr="Dengeli">Balanced</span></label>
+        <label><input type="radio" name="mode" value="cool"><span data-tr="Serin">Cool</span></label>
+        <label><input type="radio" name="mode" value="max"><span data-tr="Tam hız">Full speed</span></label>
+        <label><input type="radio" name="mode" value="custom"><span data-tr="Özel">Custom</span></label>
+      </div>
+      <svg id="chart" viewBox="0 0 600 320" aria-hidden="true"></svg>
+      <div class="now">
+        <svg id="fan" viewBox="36 36 440 440" width="84" height="84" aria-hidden="true">
+          <g id="rotor">
+            <path id="blade" d="M 229.4 206.7 C 206 132 252 58 344 50 C 304 90 290 146 303.2 225.8 A 56 56 0 0 0 229.4 206.7 Z"/>
+            <use href="#blade" transform="rotate(72 256 256)"/><use href="#blade" transform="rotate(144 256 256)"/>
+            <use href="#blade" transform="rotate(216 256 256)"/><use href="#blade" transform="rotate(288 256 256)"/>
+            <circle cx="256" cy="256" r="34"/>
+          </g>
+        </svg>
+        <label class="heat"><span data-tr="İşlemciyi ısıt">Heat up the CPU</span><input id="temp" type="range" min="40" max="100" value="68"></label>
+        <output id="out" for="temp"></output>
+      </div>
+      <p class="note" data-tr="Noktaları sürükle. Bu yalnız bir gösterim, laptopuna dokunmaz.">Drag the points. This is only a demonstration and does not touch your laptop.</p>
+    </div>
+  </section>
+
+  <section class="shot">
+    <img id="window" src="img/window.png" width="1446" height="931" alt="The CoolCurve window: temperatures and fan speeds on the left, fan modes and the curve on the right">
+    <div class="points">
+      <div><h2 data-tr="Sesi sen seç">Choose the noise</h2><p data-tr="Hazır ayarlar tek tıkla değişir. Kendi eğrin ayrı saklanır, hazır ayar seçince kaybolmaz.">Presets change with one click. Your own curve is kept apart, so trying a preset never loses it.</p></div>
+      <div><h2 data-tr="Pilde sessiz">Quiet on battery</h2><p data-tr="İstersen fişi çekince Sessiz'e geçer, takınca eski seçimine döner.">If you like, it moves to Quiet when you unplug and returns to your choice when you plug back in.</p></div>
+      <div><h2 data-tr="Köşede çalışır">Stays out of the way</h2><p data-tr="Sıcaklık saatin yanında görünür. Hesap, reklam ve veri toplama yok, internete bağlanmaz.">The temperature sits next to the clock. No account, no ads, no data collection and no network connection.</p></div>
+    </div>
+  </section>
+
+  <section id="laptops" class="split">
+    <h2 data-tr="Hangi laptoplarda çalışır">Which laptops it works on</h2>
+    <dl>
+      <dt data-tr="Uniwill ve Tongfang kasalar">Uniwill and Tongfang boards</dt>
+      <dd data-tr="Bazı Monster, XMG ve Tuxedo modelleri. Kendiliğinden tanınır, sürücü gerekmez. Monster Abra A5 V19.3 üzerinde geliştirildi.">Some Monster, XMG and Tuxedo models. Recognised by itself, no driver needed. Developed on a Monster Abra A5 V19.3.</dd>
+      <dt data-tr="Diğer laptoplar: deneysel">Other laptops: experimental</dt>
+      <dd data-tr="Modeline ait bir profil dosyası ve PawnIO sürücüsü gerekir. NBFC'nin .xml profilleri de açılır. Bu yol şimdiye kadar yalnız benzetimle denendi.">You need a profile file for your model and the PawnIO driver. NBFC .xml profiles open too. So far this has been tested only in simulation.</dd>
+    </dl>
+  </section>
+
+  <section id="safety" class="split">
+    <h2 data-tr="Laptopunu nasıl korur">How it protects your laptop</h2>
+    <ul>
+      <li data-tr="Sen bir mod seçmeden donanıma hiçbir şey yazmaz.">It writes nothing to the hardware until you pick a mode.</li>
+      <li data-tr="90° üstünde fan her zaman tam hızda döner. Eğri en düşük hızın altına inmez.">Above 90° the fan always runs at full speed, and the curve cannot go below a minimum.</li>
+      <li data-tr="Programdan çıkınca, sıcaklık okunamayınca veya fan yanıt vermeyince işi yeniden laptopa bırakır.">When you exit, when the temperature cannot be read or when the fan does not respond, the laptop takes over again.</li>
+      <li data-tr="Yanlış modelin profili fanı durdurabilir. Yalnız kendi modelin için yapılmış profili kullan.">A profile for the wrong model can stop the fan. Use only one made for your exact model.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <a class="brand" href="https://talkdedsec.com"><img src="img/talkdedsec.png" width="36" height="36" alt="">talkdedsec.com</a>
+  <a href="https://github.com/Talkdedsec">github.com/Talkdedsec</a>
+  <a href="https://github.com/Talkdedsec/coolcurve/blob/main/LICENSE" data-tr="MIT Lisansı">MIT License</a>
+</footer>
+</body>
+</html>
