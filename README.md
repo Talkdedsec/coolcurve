@@ -8,7 +8,7 @@
 Pick Quiet, Balanced or Cool, draw your own curve, or leave it to the laptop.
 
 [![Build](https://github.com/Talkdedsec/coolcurve/actions/workflows/build.yml/badge.svg)](https://github.com/Talkdedsec/coolcurve/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/Talkdedsec/coolcurve?color=b6ff00&labelColor=141414)](https://github.com/Talkdedsec/coolcurve/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Talkdedsec/coolcurve?label=release&color=b6ff00&labelColor=141414)](https://github.com/Talkdedsec/coolcurve/releases/latest)
 ![Windows x64](https://img.shields.io/badge/Windows-x64-b6ff00?labelColor=141414)
 ![.NET 10](https://img.shields.io/badge/.NET-10-b6ff00?labelColor=141414)
 [![MIT license](https://img.shields.io/badge/license-MIT-b6ff00?labelColor=141414)](LICENSE)
